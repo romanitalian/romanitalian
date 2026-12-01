@@ -33,7 +33,7 @@ from a merchant's ticket to a cited diagnosis and a reply draft.
 
 #### iOS apps
 
-Nine apps published independently on the [App Store](https://apps.apple.com/pt/developer/roman-romadin/id1881348213). The top five:
+Nine apps published independently on the [App Store](https://apps.apple.com/pt/developer/roman-romadin/id1881348213). Five of them:
 
 | App | What it does |
 |---|---|
