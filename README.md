@@ -1,13 +1,14 @@
 ### Roman Romadin
 
-Engineering Manager · Go · Payments & distributed systems · Lisbon, Portugal
+Senior Backend Engineer · Go, Python · Payments, billing & distributed systems · Lisbon, Portugal
 
-I lead backend teams that build billing and payment platforms, and I still write Go.
-Recent results with my team: lead time from ~90 to ~29 days, billing incident MTTR from 6.5 hours
-to 38 minutes, releases from twice a month to weekly.
+I build payment and billing systems in Go: idempotent processing, transactional outbox, sagas
+and event-driven services on PostgreSQL, Kafka and Kubernetes.
+Recently contributed to cutting billing incident MTTR from 6.5 hours to 38 minutes and
+P99 latency of critical billing APIs by about 35%.
 
-**What I care about:** reliable money flows (idempotency, outbox, sagas), predictable delivery,
-and engineering teams that own what they ship.
+**What I care about:** money flows that survive failures, systems that are easy to operate,
+and results that are measured.
 
 #### Building in public: paytriage
 
@@ -53,7 +54,7 @@ Articles in ITNEXT on [Medium](https://romanitalian.medium.com/), mostly Go inte
 
 #### Stack
 
-Go · PostgreSQL · pgvector · Kafka · NATS · RabbitMQ · Redis · ClickHouse · Kubernetes · AWS · GCP · OpenTelemetry · Ollama
+Go · Python · PostgreSQL · pgvector · Kafka · NATS · RabbitMQ · Redis · ClickHouse · Kubernetes · AWS · GCP · OpenTelemetry · Ollama
 
 #### Contact
 
